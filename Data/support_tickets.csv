@@ -1,0 +1,501 @@
+ticket_id,category,created_date
+TKT-00001,Delivery Issue,2026-08-02
+TKT-00002,Return Request,2026-05-07
+TKT-00003,Sizing Query,2026-06-07
+TKT-00004,Other,2026-08-11
+TKT-00005,Refund Status Follow-up,2026-03-18
+TKT-00006,Other,2026-01-10
+TKT-00007,Delivery Issue,2026-06-26
+TKT-00008,Sizing Query,2026-03-20
+TKT-00009,Delivery Issue,2026-03-12
+TKT-00010,Return Request,2026-05-12
+TKT-00011,Other,2026-08-25
+TKT-00012,Delivery Issue,2026-08-18
+TKT-00013,Delivery Issue,2026-07-17
+TKT-00014,Sizing Query,2026-03-14
+TKT-00015,Sizing Query,2026-09-13
+TKT-00016,Sizing Query,2026-08-11
+TKT-00017,Return Request,2026-01-11
+TKT-00018,Delivery Issue,2026-03-08
+TKT-00019,Other,2026-02-02
+TKT-00020,Refund Status Follow-up,2026-03-23
+TKT-00021,Other,2026-07-02
+TKT-00022,Refund Status Follow-up,2026-05-30
+TKT-00023,Sizing Query,2026-02-09
+TKT-00024,Delivery Issue,2026-06-26
+TKT-00025,Delivery Issue,2026-06-10
+TKT-00026,Refund Status Follow-up,2026-08-26
+TKT-00027,Delivery Issue,2026-03-25
+TKT-00028,Sizing Query,2026-08-26
+TKT-00029,Delivery Issue,2026-06-27
+TKT-00030,Sizing Query,2026-03-09
+TKT-00031,Sizing Query,2026-03-29
+TKT-00032,Delivery Issue,2026-07-21
+TKT-00033,Delivery Issue,2026-07-06
+TKT-00034,Sizing Query,2026-06-21
+TKT-00035,Return Request,2026-04-19
+TKT-00036,Return Request,2026-04-15
+TKT-00037,Return Request,2026-05-31
+TKT-00038,Return Request,2026-07-29
+TKT-00039,Return Request,2026-03-10
+TKT-00040,Sizing Query,2026-08-31
+TKT-00041,Return Request,2026-02-23
+TKT-00042,Return Request,2026-05-10
+TKT-00043,Return Request,2026-03-25
+TKT-00044,Other,2026-09-05
+TKT-00045,Other,2026-02-17
+TKT-00046,Delivery Issue,2026-02-04
+TKT-00047,Return Request,2026-07-04
+TKT-00048,Sizing Query,2026-02-14
+TKT-00049,Delivery Issue,2026-09-24
+TKT-00050,Return Request,2026-07-26
+TKT-00051,Delivery Issue,2026-08-27
+TKT-00052,Return Request,2026-03-24
+TKT-00053,Return Request,2026-07-21
+TKT-00054,Delivery Issue,2026-06-08
+TKT-00055,Return Request,2026-04-25
+TKT-00056,Delivery Issue,2026-05-15
+TKT-00057,Return Request,2026-01-05
+TKT-00058,Refund Status Follow-up,2026-02-09
+TKT-00059,Sizing Query,2026-02-03
+TKT-00060,Return Request,2026-07-23
+TKT-00061,Return Request,2026-03-14
+TKT-00062,Sizing Query,2026-07-20
+TKT-00063,Delivery Issue,2026-07-11
+TKT-00064,Sizing Query,2026-02-09
+TKT-00065,Return Request,2026-03-29
+TKT-00066,Refund Status Follow-up,2026-03-12
+TKT-00067,Refund Status Follow-up,2026-01-31
+TKT-00068,Delivery Issue,2026-08-05
+TKT-00069,Sizing Query,2026-04-11
+TKT-00070,Return Request,2026-09-04
+TKT-00071,Sizing Query,2026-08-16
+TKT-00072,Sizing Query,2026-08-23
+TKT-00073,Return Request,2026-07-19
+TKT-00074,Refund Status Follow-up,2026-05-16
+TKT-00075,Sizing Query,2026-04-25
+TKT-00076,Other,2026-04-10
+TKT-00077,Sizing Query,2026-06-19
+TKT-00078,Delivery Issue,2026-05-01
+TKT-00079,Delivery Issue,2026-08-20
+TKT-00080,Refund Status Follow-up,2026-02-17
+TKT-00081,Sizing Query,2026-04-09
+TKT-00082,Delivery Issue,2026-05-14
+TKT-00083,Delivery Issue,2026-03-17
+TKT-00084,Delivery Issue,2026-03-04
+TKT-00085,Sizing Query,2026-06-01
+TKT-00086,Refund Status Follow-up,2026-02-13
+TKT-00087,Sizing Query,2026-07-31
+TKT-00088,Delivery Issue,2026-04-13
+TKT-00089,Delivery Issue,2026-07-22
+TKT-00090,Sizing Query,2026-01-18
+TKT-00091,Delivery Issue,2026-08-01
+TKT-00092,Other,2026-05-07
+TKT-00093,Other,2026-08-18
+TKT-00094,Delivery Issue,2026-07-07
+TKT-00095,Delivery Issue,2026-08-06
+TKT-00096,Sizing Query,2026-06-25
+TKT-00097,Refund Status Follow-up,2026-01-30
+TKT-00098,Sizing Query,2026-09-21
+TKT-00099,Delivery Issue,2026-04-16
+TKT-00100,Delivery Issue,2026-08-28
+TKT-00101,Other,2026-05-18
+TKT-00102,Delivery Issue,2026-06-21
+TKT-00103,Return Request,2026-02-19
+TKT-00104,Delivery Issue,2026-08-31
+TKT-00105,Sizing Query,2026-08-02
+TKT-00106,Delivery Issue,2026-05-01
+TKT-00107,Sizing Query,2026-04-24
+TKT-00108,Refund Status Follow-up,2026-08-04
+TKT-00109,Sizing Query,2026-02-14
+TKT-00110,Sizing Query,2026-03-18
+TKT-00111,Sizing Query,2026-02-08
+TKT-00112,Sizing Query,2026-05-23
+TKT-00113,Refund Status Follow-up,2026-04-11
+TKT-00114,Refund Status Follow-up,2026-09-22
+TKT-00115,Return Request,2026-08-30
+TKT-00116,Delivery Issue,2026-06-11
+TKT-00117,Return Request,2026-07-26
+TKT-00118,Refund Status Follow-up,2026-05-17
+TKT-00119,Other,2026-04-25
+TKT-00120,Delivery Issue,2026-08-01
+TKT-00121,Return Request,2026-04-08
+TKT-00122,Delivery Issue,2026-03-26
+TKT-00123,Refund Status Follow-up,2026-02-08
+TKT-00124,Other,2026-08-13
+TKT-00125,Refund Status Follow-up,2026-08-02
+TKT-00126,Sizing Query,2026-01-06
+TKT-00127,Refund Status Follow-up,2026-08-16
+TKT-00128,Refund Status Follow-up,2026-03-06
+TKT-00129,Delivery Issue,2026-08-28
+TKT-00130,Sizing Query,2026-02-17
+TKT-00131,Delivery Issue,2026-02-12
+TKT-00132,Delivery Issue,2026-03-11
+TKT-00133,Other,2026-09-10
+TKT-00134,Return Request,2026-09-13
+TKT-00135,Other,2026-06-28
+TKT-00136,Refund Status Follow-up,2026-01-07
+TKT-00137,Delivery Issue,2026-06-16
+TKT-00138,Sizing Query,2026-03-22
+TKT-00139,Sizing Query,2026-07-17
+TKT-00140,Sizing Query,2026-06-05
+TKT-00141,Sizing Query,2026-08-25
+TKT-00142,Refund Status Follow-up,2026-07-09
+TKT-00143,Other,2026-03-26
+TKT-00144,Other,2026-07-28
+TKT-00145,Return Request,2026-03-06
+TKT-00146,Return Request,2026-04-14
+TKT-00147,Return Request,2026-03-05
+TKT-00148,Delivery Issue,2026-03-01
+TKT-00149,Delivery Issue,2026-04-19
+TKT-00150,Return Request,2026-08-19
+TKT-00151,Other,2026-05-01
+TKT-00152,Delivery Issue,2026-02-02
+TKT-00153,Return Request,2026-07-22
+TKT-00154,Return Request,2026-01-18
+TKT-00155,Delivery Issue,2026-06-01
+TKT-00156,Delivery Issue,2026-03-04
+TKT-00157,Other,2026-09-02
+TKT-00158,Sizing Query,2026-05-13
+TKT-00159,Return Request,2026-04-22
+TKT-00160,Delivery Issue,2026-09-12
+TKT-00161,Sizing Query,2026-05-04
+TKT-00162,Return Request,2026-07-16
+TKT-00163,Sizing Query,2026-04-28
+TKT-00164,Delivery Issue,2026-06-02
+TKT-00165,Delivery Issue,2026-05-15
+TKT-00166,Sizing Query,2026-05-21
+TKT-00167,Sizing Query,2026-04-28
+TKT-00168,Sizing Query,2026-07-07
+TKT-00169,Other,2026-05-09
+TKT-00170,Sizing Query,2026-06-19
+TKT-00171,Delivery Issue,2026-07-15
+TKT-00172,Sizing Query,2026-04-01
+TKT-00173,Sizing Query,2026-02-15
+TKT-00174,Other,2026-01-26
+TKT-00175,Refund Status Follow-up,2026-06-11
+TKT-00176,Return Request,2026-02-24
+TKT-00177,Sizing Query,2026-04-07
+TKT-00178,Return Request,2026-07-31
+TKT-00179,Sizing Query,2026-05-05
+TKT-00180,Return Request,2026-06-21
+TKT-00181,Delivery Issue,2026-02-10
+TKT-00182,Return Request,2026-08-04
+TKT-00183,Sizing Query,2026-06-10
+TKT-00184,Other,2026-01-13
+TKT-00185,Return Request,2026-05-07
+TKT-00186,Delivery Issue,2026-09-01
+TKT-00187,Other,2026-05-08
+TKT-00188,Other,2026-04-14
+TKT-00189,Refund Status Follow-up,2026-01-08
+TKT-00190,Sizing Query,2026-09-08
+TKT-00191,Refund Status Follow-up,2026-03-02
+TKT-00192,Return Request,2026-06-10
+TKT-00193,Delivery Issue,2026-04-26
+TKT-00194,Return Request,2026-05-28
+TKT-00195,Sizing Query,2026-02-02
+TKT-00196,Return Request,2026-08-09
+TKT-00197,Return Request,2026-02-13
+TKT-00198,Other,2026-06-18
+TKT-00199,Sizing Query,2026-03-11
+TKT-00200,Delivery Issue,2026-07-02
+TKT-00201,Return Request,2026-01-26
+TKT-00202,Sizing Query,2026-02-12
+TKT-00203,Other,2026-09-01
+TKT-00204,Sizing Query,2026-06-13
+TKT-00205,Return Request,2026-08-08
+TKT-00206,Other,2026-04-07
+TKT-00207,Delivery Issue,2026-07-25
+TKT-00208,Return Request,2026-01-21
+TKT-00209,Other,2026-07-13
+TKT-00210,Sizing Query,2026-02-05
+TKT-00211,Sizing Query,2026-06-23
+TKT-00212,Delivery Issue,2026-05-10
+TKT-00213,Sizing Query,2026-06-20
+TKT-00214,Delivery Issue,2026-03-12
+TKT-00215,Sizing Query,2026-01-29
+TKT-00216,Delivery Issue,2026-07-26
+TKT-00217,Return Request,2026-05-05
+TKT-00218,Delivery Issue,2026-02-03
+TKT-00219,Return Request,2026-04-24
+TKT-00220,Delivery Issue,2026-01-04
+TKT-00221,Refund Status Follow-up,2026-08-26
+TKT-00222,Return Request,2026-09-27
+TKT-00223,Delivery Issue,2026-04-19
+TKT-00224,Other,2026-03-26
+TKT-00225,Other,2026-06-19
+TKT-00226,Other,2026-05-18
+TKT-00227,Other,2026-07-24
+TKT-00228,Return Request,2026-02-26
+TKT-00229,Sizing Query,2026-04-13
+TKT-00230,Sizing Query,2026-02-26
+TKT-00231,Delivery Issue,2026-09-14
+TKT-00232,Refund Status Follow-up,2026-04-19
+TKT-00233,Sizing Query,2026-06-23
+TKT-00234,Return Request,2026-08-02
+TKT-00235,Refund Status Follow-up,2026-06-17
+TKT-00236,Refund Status Follow-up,2026-01-11
+TKT-00237,Delivery Issue,2026-09-24
+TKT-00238,Sizing Query,2026-08-15
+TKT-00239,Return Request,2026-03-24
+TKT-00240,Return Request,2026-09-25
+TKT-00241,Delivery Issue,2026-08-29
+TKT-00242,Delivery Issue,2026-05-31
+TKT-00243,Sizing Query,2026-04-27
+TKT-00244,Return Request,2026-04-08
+TKT-00245,Other,2026-03-11
+TKT-00246,Sizing Query,2026-03-05
+TKT-00247,Sizing Query,2026-02-03
+TKT-00248,Delivery Issue,2026-02-19
+TKT-00249,Return Request,2026-09-22
+TKT-00250,Return Request,2026-03-29
+TKT-00251,Sizing Query,2026-02-27
+TKT-00252,Delivery Issue,2026-08-18
+TKT-00253,Delivery Issue,2026-06-10
+TKT-00254,Return Request,2026-01-01
+TKT-00255,Sizing Query,2026-03-09
+TKT-00256,Sizing Query,2026-08-01
+TKT-00257,Other,2026-03-16
+TKT-00258,Other,2026-06-30
+TKT-00259,Sizing Query,2026-06-06
+TKT-00260,Return Request,2026-01-06
+TKT-00261,Refund Status Follow-up,2026-02-04
+TKT-00262,Other,2026-01-19
+TKT-00263,Sizing Query,2026-08-11
+TKT-00264,Sizing Query,2026-07-18
+TKT-00265,Return Request,2026-02-04
+TKT-00266,Sizing Query,2026-07-01
+TKT-00267,Refund Status Follow-up,2026-02-12
+TKT-00268,Sizing Query,2026-03-26
+TKT-00269,Return Request,2026-07-05
+TKT-00270,Return Request,2026-08-21
+TKT-00271,Refund Status Follow-up,2026-03-22
+TKT-00272,Sizing Query,2026-02-26
+TKT-00273,Sizing Query,2026-01-06
+TKT-00274,Refund Status Follow-up,2026-04-26
+TKT-00275,Delivery Issue,2026-06-03
+TKT-00276,Sizing Query,2026-02-01
+TKT-00277,Sizing Query,2026-06-29
+TKT-00278,Delivery Issue,2026-06-24
+TKT-00279,Refund Status Follow-up,2026-02-12
+TKT-00280,Sizing Query,2026-01-24
+TKT-00281,Delivery Issue,2026-02-23
+TKT-00282,Return Request,2026-02-18
+TKT-00283,Delivery Issue,2026-02-18
+TKT-00284,Sizing Query,2026-07-26
+TKT-00285,Return Request,2026-03-02
+TKT-00286,Other,2026-05-16
+TKT-00287,Return Request,2026-07-29
+TKT-00288,Refund Status Follow-up,2026-06-28
+TKT-00289,Delivery Issue,2026-04-24
+TKT-00290,Other,2026-07-18
+TKT-00291,Refund Status Follow-up,2026-01-06
+TKT-00292,Sizing Query,2026-06-13
+TKT-00293,Delivery Issue,2026-04-05
+TKT-00294,Delivery Issue,2026-02-23
+TKT-00295,Delivery Issue,2026-02-18
+TKT-00296,Return Request,2026-07-08
+TKT-00297,Return Request,2026-09-17
+TKT-00298,Refund Status Follow-up,2026-02-01
+TKT-00299,Delivery Issue,2026-03-23
+TKT-00300,Refund Status Follow-up,2026-03-14
+TKT-00301,Delivery Issue,2026-05-13
+TKT-00302,Return Request,2026-05-01
+TKT-00303,Other,2026-07-02
+TKT-00304,Delivery Issue,2026-01-31
+TKT-00305,Sizing Query,2026-05-17
+TKT-00306,Return Request,2026-01-29
+TKT-00307,Sizing Query,2026-08-05
+TKT-00308,Delivery Issue,2026-06-26
+TKT-00309,Delivery Issue,2026-08-26
+TKT-00310,Refund Status Follow-up,2026-07-20
+TKT-00311,Refund Status Follow-up,2026-07-04
+TKT-00312,Return Request,2026-04-11
+TKT-00313,Return Request,2026-08-16
+TKT-00314,Other,2026-04-16
+TKT-00315,Return Request,2026-03-08
+TKT-00316,Delivery Issue,2026-02-26
+TKT-00317,Other,2026-05-19
+TKT-00318,Delivery Issue,2026-05-21
+TKT-00319,Return Request,2026-03-10
+TKT-00320,Sizing Query,2026-06-06
+TKT-00321,Return Request,2026-02-25
+TKT-00322,Return Request,2026-09-10
+TKT-00323,Sizing Query,2026-01-09
+TKT-00324,Sizing Query,2026-01-11
+TKT-00325,Delivery Issue,2026-03-30
+TKT-00326,Return Request,2026-09-03
+TKT-00327,Sizing Query,2026-02-27
+TKT-00328,Other,2026-09-25
+TKT-00329,Sizing Query,2026-04-01
+TKT-00330,Delivery Issue,2026-04-04
+TKT-00331,Return Request,2026-01-29
+TKT-00332,Other,2026-07-15
+TKT-00333,Refund Status Follow-up,2026-08-23
+TKT-00334,Refund Status Follow-up,2026-08-11
+TKT-00335,Delivery Issue,2026-02-09
+TKT-00336,Return Request,2026-06-25
+TKT-00337,Sizing Query,2026-05-02
+TKT-00338,Sizing Query,2026-03-20
+TKT-00339,Delivery Issue,2026-07-26
+TKT-00340,Return Request,2026-06-18
+TKT-00341,Other,2026-08-22
+TKT-00342,Return Request,2026-08-25
+TKT-00343,Delivery Issue,2026-08-20
+TKT-00344,Sizing Query,2026-01-29
+TKT-00345,Sizing Query,2026-06-17
+TKT-00346,Refund Status Follow-up,2026-05-10
+TKT-00347,Return Request,2026-02-17
+TKT-00348,Refund Status Follow-up,2026-01-07
+TKT-00349,Delivery Issue,2026-02-25
+TKT-00350,Sizing Query,2026-08-17
+TKT-00351,Sizing Query,2026-07-04
+TKT-00352,Delivery Issue,2026-07-30
+TKT-00353,Other,2026-09-01
+TKT-00354,Delivery Issue,2026-01-13
+TKT-00355,Delivery Issue,2026-04-20
+TKT-00356,Sizing Query,2026-07-21
+TKT-00357,Return Request,2026-07-18
+TKT-00358,Sizing Query,2026-07-06
+TKT-00359,Return Request,2026-02-07
+TKT-00360,Return Request,2026-02-04
+TKT-00361,Return Request,2026-04-26
+TKT-00362,Refund Status Follow-up,2026-05-22
+TKT-00363,Sizing Query,2026-03-27
+TKT-00364,Refund Status Follow-up,2026-07-06
+TKT-00365,Sizing Query,2026-03-01
+TKT-00366,Other,2026-04-01
+TKT-00367,Refund Status Follow-up,2026-01-28
+TKT-00368,Other,2026-05-17
+TKT-00369,Return Request,2026-07-20
+TKT-00370,Delivery Issue,2026-09-21
+TKT-00371,Other,2026-03-06
+TKT-00372,Return Request,2026-06-21
+TKT-00373,Return Request,2026-01-14
+TKT-00374,Sizing Query,2026-05-16
+TKT-00375,Delivery Issue,2026-08-27
+TKT-00376,Other,2026-01-18
+TKT-00377,Other,2026-04-14
+TKT-00378,Other,2026-02-02
+TKT-00379,Return Request,2026-05-24
+TKT-00380,Other,2026-08-18
+TKT-00381,Refund Status Follow-up,2026-05-07
+TKT-00382,Sizing Query,2026-07-20
+TKT-00383,Delivery Issue,2026-03-24
+TKT-00384,Delivery Issue,2026-08-14
+TKT-00385,Other,2026-03-05
+TKT-00386,Other,2026-06-06
+TKT-00387,Refund Status Follow-up,2026-04-07
+TKT-00388,Refund Status Follow-up,2026-06-05
+TKT-00389,Sizing Query,2026-03-15
+TKT-00390,Sizing Query,2026-05-24
+TKT-00391,Delivery Issue,2026-03-14
+TKT-00392,Refund Status Follow-up,2026-07-18
+TKT-00393,Refund Status Follow-up,2026-03-03
+TKT-00394,Other,2026-03-31
+TKT-00395,Other,2026-01-05
+TKT-00396,Refund Status Follow-up,2026-05-15
+TKT-00397,Other,2026-01-01
+TKT-00398,Refund Status Follow-up,2026-05-07
+TKT-00399,Return Request,2026-08-20
+TKT-00400,Other,2026-06-28
+TKT-00401,Other,2026-05-22
+TKT-00402,Sizing Query,2026-02-28
+TKT-00403,Delivery Issue,2026-08-24
+TKT-00404,Sizing Query,2026-01-07
+TKT-00405,Return Request,2026-02-22
+TKT-00406,Delivery Issue,2026-01-24
+TKT-00407,Other,2026-04-06
+TKT-00408,Delivery Issue,2026-02-18
+TKT-00409,Sizing Query,2026-02-11
+TKT-00410,Refund Status Follow-up,2026-08-20
+TKT-00411,Return Request,2026-05-27
+TKT-00412,Sizing Query,2026-07-13
+TKT-00413,Return Request,2026-05-23
+TKT-00414,Other,2026-07-22
+TKT-00415,Return Request,2026-07-24
+TKT-00416,Delivery Issue,2026-04-30
+TKT-00417,Delivery Issue,2026-08-16
+TKT-00418,Return Request,2026-01-28
+TKT-00419,Sizing Query,2026-09-11
+TKT-00420,Sizing Query,2026-05-06
+TKT-00421,Refund Status Follow-up,2026-02-12
+TKT-00422,Delivery Issue,2026-08-22
+TKT-00423,Return Request,2026-06-30
+TKT-00424,Delivery Issue,2026-05-18
+TKT-00425,Return Request,2026-03-15
+TKT-00426,Delivery Issue,2026-06-20
+TKT-00427,Sizing Query,2026-08-05
+TKT-00428,Refund Status Follow-up,2026-04-12
+TKT-00429,Refund Status Follow-up,2026-02-10
+TKT-00430,Delivery Issue,2026-02-10
+TKT-00431,Delivery Issue,2026-08-03
+TKT-00432,Delivery Issue,2026-06-19
+TKT-00433,Sizing Query,2026-03-10
+TKT-00434,Return Request,2026-05-11
+TKT-00435,Other,2026-02-15
+TKT-00436,Other,2026-04-04
+TKT-00437,Delivery Issue,2026-08-06
+TKT-00438,Other,2026-03-11
+TKT-00439,Return Request,2026-09-17
+TKT-00440,Refund Status Follow-up,2026-07-07
+TKT-00441,Refund Status Follow-up,2026-01-16
+TKT-00442,Sizing Query,2026-03-27
+TKT-00443,Refund Status Follow-up,2026-03-25
+TKT-00444,Other,2026-06-05
+TKT-00445,Sizing Query,2026-09-27
+TKT-00446,Return Request,2026-03-12
+TKT-00447,Delivery Issue,2026-02-17
+TKT-00448,Sizing Query,2026-07-23
+TKT-00449,Delivery Issue,2026-06-18
+TKT-00450,Refund Status Follow-up,2026-04-12
+TKT-00451,Refund Status Follow-up,2026-07-08
+TKT-00452,Sizing Query,2026-05-10
+TKT-00453,Other,2026-08-28
+TKT-00454,Sizing Query,2026-09-08
+TKT-00455,Delivery Issue,2026-03-26
+TKT-00456,Delivery Issue,2026-07-13
+TKT-00457,Return Request,2026-05-16
+TKT-00458,Delivery Issue,2026-07-18
+TKT-00459,Sizing Query,2026-04-10
+TKT-00460,Sizing Query,2026-04-02
+TKT-00461,Refund Status Follow-up,2026-01-06
+TKT-00462,Delivery Issue,2026-08-15
+TKT-00463,Sizing Query,2026-05-20
+TKT-00464,Delivery Issue,2026-04-15
+TKT-00465,Return Request,2026-05-26
+TKT-00466,Sizing Query,2026-09-24
+TKT-00467,Return Request,2026-08-13
+TKT-00468,Return Request,2026-08-30
+TKT-00469,Other,2026-04-12
+TKT-00470,Return Request,2026-06-27
+TKT-00471,Delivery Issue,2026-05-22
+TKT-00472,Return Request,2026-08-13
+TKT-00473,Delivery Issue,2026-07-17
+TKT-00474,Refund Status Follow-up,2026-05-27
+TKT-00475,Other,2026-05-10
+TKT-00476,Return Request,2026-07-17
+TKT-00477,Refund Status Follow-up,2026-05-16
+TKT-00478,Sizing Query,2026-02-03
+TKT-00479,Refund Status Follow-up,2026-01-15
+TKT-00480,Sizing Query,2026-09-24
+TKT-00481,Delivery Issue,2026-03-11
+TKT-00482,Sizing Query,2026-08-05
+TKT-00483,Other,2026-01-31
+TKT-00484,Other,2026-02-08
+TKT-00485,Return Request,2026-01-08
+TKT-00486,Delivery Issue,2026-03-07
+TKT-00487,Delivery Issue,2026-09-22
+TKT-00488,Delivery Issue,2026-06-05
+TKT-00489,Other,2026-01-03
+TKT-00490,Other,2026-07-25
+TKT-00491,Delivery Issue,2026-09-10
+TKT-00492,Return Request,2026-02-10
+TKT-00493,Sizing Query,2026-05-29
+TKT-00494,Return Request,2026-09-17
+TKT-00495,Delivery Issue,2026-03-31
+TKT-00496,Delivery Issue,2026-04-04
+TKT-00497,Other,2026-06-17
+TKT-00498,Other,2026-09-26
+TKT-00499,Sizing Query,2026-09-08
+TKT-00500,Sizing Query,2026-07-23
