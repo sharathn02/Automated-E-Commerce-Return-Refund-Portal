@@ -2,7 +2,7 @@
 
 **Client:** UrbanThread (Simulated D2C Apparel & Footwear Brand)  
 **Role:** IT Business Analyst  
-**Tools:** Draw.io, Jira, Figma, Excel, SQL  
+**Tools:** Draw.io, Jira, Excel, SQL  
 **Scope:** Requirements Gathering, BPMN, Agile Backlog, Wireframing & UAT
 
 ## 1. Project Overview
@@ -35,16 +35,7 @@ Designed an automated, rules-driven MVP featuring:
 - **API Integration:** Automatic RMA generation, courier scheduling, and refund initiation after warehouse QC approval.
 - **Exception Queue:** Routes damaged-item claims, expired returns, and high-value orders for manual review.
 
-## 5. Key Portfolio Deliverables
-
-- Stakeholder Matrix & Project Scope
-- As-Is and To-Be BPMN Diagrams
-- 3 Epics and 9 Agile User Stories
-- Given/When/Then Acceptance Criteria
-- Low-Fidelity Figma Wireframes
-- UAT Test Cases & Requirements Traceability Matrix (RTM)
-
-## 6. Key Risks & Mitigation
+## 5. Key Risks & Mitigation
 
 - **Return Fraud:** Mandatory photo evidence and warehouse QC verification.
 - **API Downtime:** Automated retry queues and IT Operations alerts.
@@ -52,4 +43,4 @@ Designed an automated, rules-driven MVP featuring:
 
 **Disclaimer:** UrbanThread is a simulated business. All metrics and outcomes are hypothetical portfolio assumptions.
 
-**Key Skills:** Business Analysis | BPMN | Agile | Jira | Requirements Engineering | UAT | API Workflows
+**Key Skills:** Business Analysis | BPMN | Agile | Jira | Requirements Engineering | UAT 
